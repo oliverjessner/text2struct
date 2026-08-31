@@ -46,5 +46,14 @@
         "sqlite",
         "cli"
     ],
-    "license": "MIT"
+    "license": "MIT",
+        "author": {
+        "name": "oliverjessner",
+        "url": "https://oliverjessner.at"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/oliverjessner/text2struct/"
+    },
+    "homepage": "https://oliverjessner.at/"
 }
