@@ -1,5 +1,9 @@
 # Text2Struct
 
+[![License MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![Node 18+](https://img.shields.io/badge/Node-18%2B-43853d)](package.json)
+[![Zero runtime dependencies](https://img.shields.io/badge/runtime_dependencies-0-276749)](package.json)
+
 Convert text lists into structured data.
 
 Text2Struct is a small, dependency-free JavaScript library and CLI for turning
